@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Kadıköy Korsan Taksi | Sabiha Gökçen Yolu, 7/24</title>
+  <link href="https://kadikoykorsantaksi.github.io/" rel="alternate" type="text/html"/>
+  <link href="https://kadikoykorsantaksi.github.io/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <id>https://kadikoykorsantaksi.github.io/</id>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <author><name>İstanbul Korsan Taksi</name></author>
+  <entry>
+    <title>Kadıköy Korsan Taksi | Sabiha Gökçen Yolu, 7/24</title>
+    <link href="https://kadikoykorsantaksi.github.io/" rel="alternate" type="text/html"/>
+    <id>https://kadikoykorsantaksi.github.io/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Kadıköy korsan taksi ile Göztepe çıkışlı gece yolculuğu, Sabiha Gökçen uçuşu ve Harem Otogarı bağlantısı. Konum atın, araç kapınıza gelsin.</summary>
+  </entry>
+</feed>
